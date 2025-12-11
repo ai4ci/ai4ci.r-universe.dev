@@ -7,6 +7,10 @@
 rOpenSci universe development packages
 
 * ggoutbreak - Estimate Incidence, Proportions and Exponential Growth Rates
+* interfacer - Enforce contracts and dispatch for dataframes
+* huxtableone - Statistical summary tables for dataframes
+* tidyabc - Approximate Bayesian Computing framework
+* ukc19 - COVID-19 data from the UK
 
 https://github.com/r-universe/ai4ci/actions
 
