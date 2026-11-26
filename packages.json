@@ -23,5 +23,10 @@
     "package" : "ukc19",
     "url" : "https://github.com/ai4ci/ukc19",
     "branch" : "*release"
+  },
+  {
+    "package" : "pitw",
+    "url" : "https://github.com/ai4ci/pit-wasserstein",
+    "branch" : "*release"
   }
 ]
